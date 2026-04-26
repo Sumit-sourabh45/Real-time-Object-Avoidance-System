@@ -1,0 +1,10 @@
+# YOLOv8 model weights
+*.pt
+
+# Calibration config
+distance_thresholds.npz
+
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
